@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ankit Patel 👋</h1>
 <p align="center">Co-Founder & Director at <a href="https://sudosys.org"><b>SudoSys</b></a> · Software Developer at <b>Alphaware</b> · Mumbai, India</p>
 
-I co-founded SudoSys to help businesses solve their problems with AI and technology. We start with the problem, build what fixes it, and stay until it runs. From intuition to execution.
+I co-founded SudoSys to help businesses solve their problems with AI and technology.
 
 ### 🚀 What I work on
 - **AI engineering**: assistants, agents and automation built into real business workflows
